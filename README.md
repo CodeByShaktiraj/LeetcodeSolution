@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0024-swap-nodes-in-pairs) |
 | [0086-partition-list](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0086-partition-list) |
+| [0141-linked-list-cycle](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0142-linked-list-cycle-ii) |
 | [0203-remove-linked-list-elements](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0234-palindrome-linked-list) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0086-partition-list) |
+| [0141-linked-list-cycle](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0202-happy-number) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0076-minimum-window-substring) |
+| [0141-linked-list-cycle](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0142-linked-list-cycle-ii) |
 | [0187-repeated-dna-sequences](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0202-happy-number) |
@@ -267,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/CodeByShaktiraj/LeetcodeSolution/tree/master/0202-happy-number) |
 ## Quicksort
