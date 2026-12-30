@@ -10,7 +10,9 @@
  */
 class Solution {
     public ListNode insertionSortList(ListNode head) {
-
+       if (head == null || head.next == null) {
+            return head;
+        }
         // Dummy node to maintain the beginning of the sorted list
         ListNode dummy = new ListNode(0);
 
